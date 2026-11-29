@@ -10,14 +10,22 @@ The linearized ADMM (LADMM) is adopted, equipped with adaptive penalty parameter
 ## File structure
 ```
 
-©À©¤©¤ main_ladmm_ensvm.m       % Main script: data loading, train/test split, prediction, evaluation and plotting
-©À©¤©¤ ladmm_ensvm.m            % Core LADMM iteration function
-©À©¤©¤ power_eig.m              % Power iteration to estimate the maximum eigenvalue
-©À©¤©¤ prox_loss.m              % Proximal operator for six loss functions
-©À©¤©¤ compute_obj_ensvm.m      % Compute full primal objective value
-©À©¤©¤ eval_loss.m              % Evaluate scalar loss value
-©À©¤©¤ X.txt                    % Feature matrix, each row corresponds to one sample
-©À©¤©¤ Y.txt                    % Label vector with entries +1 / -1
+
+main_ladmm_ensvm.m       % Main script: data loading, train/test split, prediction, evaluation and plotting
+
+ladmm_ensvm.m            % Core LADMM iteration function
+
+power_eig.m              % Power iteration to estimate the maximum eigenvalue
+
+prox_loss.m              % Proximal operator for six loss functions
+
+compute_obj_ensvm.m      % Compute full primal objective value
+
+eval_loss.m              % Evaluate scalar loss value
+
+X.txt                    % Feature matrix, each row corresponds to one sample
+
+Y.txt                    % Label vector with entries +1 / -1
 
 ## Supported loss types
 | `loss_type` | Loss description |
